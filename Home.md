@@ -1,1 +1,4 @@
-Welcome to the WPCheatSheet wiki!
+
+# Tartalomjegyzék
+
+* [Általános tagek](/istvankrucsanyica/WPCheatSheet/wiki/Általános-tagek)
