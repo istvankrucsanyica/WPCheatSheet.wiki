@@ -35,4 +35,47 @@ Paraméterek:
 - **$more_link_text**: *string*, opcionális, alapértelmezetten: null, a "tovább gomb" szövegéért felel
 - **$strip_teaser**: *boolean*, opcionális, alapértelmezetten: `false`
 
+```
+// ebben az esetben a tovább olvasom felirat és a bejegyzés címe jelenik meg
+<?php the_content( 'Tovább olvasom:' . get_the_title() ); ?>
+```
+
 &nbsp;
+
+## the_category()
+[the_category()](https://developer.wordpress.org/reference/functions/the_category/) dokumentáció
+
+Az aktuális poszthoz rendelt kategóriákat írja ki.
+
+Paraméterek:
+- **$separator**: *string*, opcionális, alapértelmezetten: '', a kategóriák közötti elválasztó
+- **$parents**: *string*, opcionális, alapértelmezetten: '', a szülőkategóriák megjelenítésért felel
+- **$post_id**: *integer*, opcionális, alapértelmezetten: `false`, 
+
+```
+// vesszőkkel választja el a kategóriákat
+<?php the_category( ', ' ); ?>
+
+// ún. bullet (•) karakterekkel választja el a kategóriákat
+<?php the_category( '&bull;' ); ?>
+```
+&nbsp;
+
+
+## the_tags()
+[the_tags()](https://developer.wordpress.org/reference/functions/the_tags/) dokumentáció
+
+Az aktuális poszt címkéit jeleníti meg.
+
+Paraméterek:
+- **$before**: *string*, opcionális, alapértelmezetten: `null`, a lista elé kerülő *string*
+- **$sep**: *string*, opcionális, alapértelmezetten: ',', a címkék közötti elválasztó
+- **$after**: *string*, opcionális, alapértelmezetten: '', a lista mögé kerülő *string*
+
+```
+// felsorolást készít a címkékből
+<?php the_tags( '<ul><li>', '</li><li>', '</li></ul>' ); ?>
+```
+
+&nbsp;
+
