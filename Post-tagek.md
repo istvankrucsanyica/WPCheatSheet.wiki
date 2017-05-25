@@ -1,4 +1,4 @@
-#Post tagek
+# Post tagek
 
 Posztoknál általában használt tagek. 
 
